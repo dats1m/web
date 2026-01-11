@@ -21,4 +21,6 @@ def calculate_discount(price, discount_percent):
     discount_percent = abs(discount_percent)
     price_with_discount = price - price * (discount_percent/100)
     return price_with_discount
-print(calculate_discount(100,50))   
+print(calculate_discount(100,50))
+
+print("Hello World")

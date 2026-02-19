@@ -1,1 +1,15 @@
-*.mp4
+.vscode/
+__pycache__/
+env/
+datamsk.csv
+diary.txt
+export.csv
+ferma.csv
+kurs.txt
+learn_python_koans/
+mybot/
+poem.txt
+config.py
+python.org.html
+sales.csv
+Kurs.py
